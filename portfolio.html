@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio • Samson</title>
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><div class="logo">S</div><span>Samson.dev</span></a>
+    <div class="hamburger" aria-label="Menu" role="button" tabindex="0"><span></span></div>
+    <nav><ul>
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>Selected Projects</h1>
+  <p class="muted">A few projects that showcase my approach to UI quality, responsiveness, and performance.</p>
+
+  <div class="grid grid-3">
+    <article class="card pad project">
+      <img src="images/project-1.jpg" alt="Project cover">
+      <h3>Personal Portfolio</h3>
+      <p class="muted">Responsive multi-page portfolio with mobile menu and clean components.</p>
+      <div class="badges"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+    </article>
+
+    <article class="card pad project">
+      <img src="images/project-2.jpg" alt="Project cover">
+      <h3>Product Landing</h3>
+      <p class="muted">Marketing page with smooth animations and accessible forms.</p>
+      <div class="badges"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+    </article>
+
+    <article class="card pad project">
+      <img src="images/project-3.jpg" alt="Project cover">
+      <h3>React UI Demo</h3>
+      <p class="muted">Component-based UI with stateful interactions and routing.</p>
+      <div class="badges"><span class="tag">React</span><span class="tag">CSS</span></div>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Samson.</div>
+    <div class="social"><a class="icon" href="https://github.com/" target="_blank">GH</a><a class="icon" href="https://www.linkedin.com/" target="_blank">in</a></div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script src="script.js"></script>
+</body></html>

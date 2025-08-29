@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services • Samson</title>
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><div class="logo">S</div><span>Samson.dev</span></a>
+    <div class="hamburger" aria-label="Menu" role="button" tabindex="0"><span></span></div>
+    <nav><ul>
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>Services</h1>
+  <div class="grid grid-3">
+    <div class="card pad">
+      <h3>Frontend Development</h3>
+      <p class="muted">Pixel-perfect, responsive interfaces built with modern HTML, CSS, and JavaScript.</p>
+      <div class="badges"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+    </div>
+    <div class="card pad">
+      <h3>UI/UX Implementation</h3>
+      <p class="muted">Bring Figma designs to life with attention to detail, accessibility, and interactions.</p>
+      <div class="badges"><span class="tag">Figma</span><span class="tag">Accessibility</span></div>
+    </div>
+    <div class="card pad">
+      <h3>Performance & SEO</h3>
+      <p class="muted">Optimize assets, layout, and semantics for speed and discoverability.</p>
+      <div class="badges"><span class="tag">Lighthouse</span><span class="tag">Best Practices</span></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Samson.</div>
+    <div class="social"><a class="icon" href="https://github.com/" target="_blank">GH</a><a class="icon" href="https://www.linkedin.com/" target="_blank">in</a></div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script src="script.js"></script>
+</body></html>

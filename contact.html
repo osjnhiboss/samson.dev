@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact • Samson</title>
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html"><div class="logo">S</div><span>Samson.dev</span></a>
+    <div class="hamburger" aria-label="Menu" role="button" tabindex="0"><span></span></div>
+    <nav><ul>
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main class="container section">
+  <div class="grid grid-2">
+    <section class="card pad">
+      <h1>Let’s Work Together</h1>
+      <p class="muted">Got a project, collaboration, or idea? I’m one message away.</p>
+
+      <div class="contact-list" style="margin:12px 0 22px">
+        <div class="contact-item">
+          <span>WhatsApp:</span>
+          <!-- Only the icon is clickable -->
+          <a href="https://wa.me/234XXXXXXXXXX" target="_blank" aria-label="WhatsApp">
+            <img src="images/whatsapp.png" alt="WhatsApp">
+          </a>
+        </div>
+        <div class="contact-item">
+          <span>Email:</span>
+          <a href="mailto:youremail@example.com" aria-label="Email">
+            <img src="images/email.png" alt="Email">
+          </a>
+        </div>
+      </div>
+
+      <form onsubmit="event.preventDefault(); alert('Thanks! This demo form does not send emails yet.');">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <aside class="grid">
+      <div class="card pad"><h3>Response time</h3><p class="muted">Usually within 24 hours.</p></div>
+      <div class="card pad"><h3>Location</h3><p class="muted">Remote / GMT+1</p></div>
+      <div class="card pad"><h3>Availability</h3><p class="muted">Open to freelance & internships.</p></div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Samson.</div>
+    <div class="social"><a class="icon" href="https://github.com/" target="_blank">GH</a><a class="icon" href="https://www.linkedin.com/" target="_blank">in</a></div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script src="script.js"></script>
+</body></html>
